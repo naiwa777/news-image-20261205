@@ -1,0 +1,23 @@
+make.fun bounty: Sum up 5 December's world news in one image
+https://make.fun/bounty/news-image-20261205
+Checked: 2026-12-05 ~09:25 CST (01:25 UTC)
+
+Entry image: image.png
+  format: PNG, mode RGB, size 1024 x 1024
+  bytes: 122292 (limit: at most 1 MiB = 1048576) -> PASS
+  sha256: 58d1be8a5f493f0d38e729a21de89d1962a6d8996c5d781bcf91a3519ebde116
+
+Local verification of main.py (run twice, default output overridden
+to a temp path for local testing; sandbox run uses /output/entry.png):
+  run 1: python3 main.py /tmp/mf_run1/entry.png -> 122292 bytes
+         sha256 58d1be8a5f493f0d38e729a21de89d1962a6d8996c5d781bcf91a3519ebde116
+  run 2: python3 main.py /tmp/mf_run2/entry.png -> 122292 bytes
+         sha256 58d1be8a5f493f0d38e729a21de89d1962a6d8996c5d781bcf91a3519ebde116
+  cmp run1 run2: IDENTICAL
+  cmp run1 image.png: IDENTICAL
+  requirement "program runs twice, both runs must write the same bytes": PASS
+
+Not done (waiting for user confirmation):
+  - no make.fun account created, no registration
+  - no GitHub repo created or pushed
+  - nothing submitted, nothing paid
